@@ -1,0 +1,26 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+img {
+  height: 300px;
+  width: 300px;
+}
+
+section {
+  height: 500px;
+  width: 400px;
+  margin-top: 40px;
+  border-radius: 20px;
+  background-color: rgb(251, 237, 239);
+}
+
+#root {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100vw;
+  justify-content: space-evenly;
+  background-color: rgb(240, 171, 158);
+}
